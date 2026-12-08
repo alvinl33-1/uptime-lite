@@ -1,0 +1,16 @@
+# One [[monitor]] table per site. Copy this file to config/monitors.toml and edit it.
+# The scheduler re-reads the file within a few seconds of a change:
+# new names are added, changed URLs or intervals are updated, and
+# monitors you remove are deleted together with their history.
+#
+# interval_seconds: 30 to 3600 (default 60)
+
+[[monitor]]
+name = "Example"
+url = "https://example.com"
+interval_seconds = 60
+
+[[monitor]]
+name = "Wikipedia"
+url = "https://www.wikipedia.org"
+interval_seconds = 120
