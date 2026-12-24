@@ -2,8 +2,6 @@
 
 A small self-hosted uptime monitor and public status page, built with FastAPI, PostgreSQL, Redis workers and React. List your sites in a TOML file, run `docker compose up`, and get a status page with 24-hour uptime, response times and incidents.
 
-**Live demo of the full kit:** <https://35-224-222-83.sslip.io> (resets every hour)
-
 ![Status page during a partial outage](docs/screenshots/01-status-page-partial-outage.png)
 
 ## Features
